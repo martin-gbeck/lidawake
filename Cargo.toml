@@ -1,0 +1,20 @@
+[package]
+name = "lidawake"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+license = "MIT"
+publish = false
+description = "Keep a MacBook awake with the lid closed, with or without external displays"
+
+[dependencies]
+core-foundation = "0.10"
+global-hotkey = "0.8.0"
+libc = "0.2"
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSProcessInfo", "NSString", "NSObject"] }
+signal-hook = "0.3"
+tao = "0.35"
+tray-icon = "0.24"
+
+[profile.release]
+strip = true
